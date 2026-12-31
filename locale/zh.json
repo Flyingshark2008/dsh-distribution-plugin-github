@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "分发示例",
+    "description": "在消息输入框下方显示一个“分发示例”小徽标，并提供 distribution_demo_info 工具，用于查看本插件的版本和安装目录。同一份包可从 npm、本地目录或 GitHub 仓库安装；DSHM 端侧安装器仅支持 npm 与 GitHub。"
+  }
+}
