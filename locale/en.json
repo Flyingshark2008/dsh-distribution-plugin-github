@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Distribution demo",
+    "description": "Shows a small \"Distribution demo\" badge below the message composer and adds the distribution_demo_info tool, which reports this plugin's version and install directory. Install the same package from npm, a local directory, or a GitHub repository; the DSHM on-device installer accepts npm and GitHub only."
+  }
+}
